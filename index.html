@@ -4,70 +4,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>🔥 RAQAMLI EKOTIZIM | Xush Kelibsiz</title>
-    <!-- Premium Font: Outfit -->
+    <title>Oybekjon | Link Hub</title>
+    <!-- Premium Fonts: Inter and Fira Code -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Feather Icons for professional UI -->
+    <script src="https://unpkg.com/feather-icons"></script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Matter.js from CDN -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js" defer></script>
-
-    <!-- Custom Logic -->
-    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <!-- Orqa fon Premium Bloblari -->
-    <div class="blob-cont">
-        <div class="yellow blob"></div>
-        <div class="red blob"></div>
-        <div class="cyan blob"></div>
-    </div>
+    <div class="background-grid"></div>
+    <div class="glow-blob"></div>
 
-    <!-- Matnlar qismi (Aggressiv Marketing) -->
-    <div class="overlay-ui">
-        <h1 class="main-title">🔥 BIZNESINGIZNI PORTLATISH MAQSADIDAMISIZ?</h1>
-        <p class="sub-title">Shunchaki kuzatuvchi bo'lmang! O'zingizga kerakli platformani tanlang va men bilan hoziroq
-            bog'laning. Menga vaqt sarflash yoqmaydi, faqat kafolatlangan natija!</p>
-        <p class="instruction">TUGMALARNI SUDRAB OTING YOKI USTIGA BOSING!</p>
-    </div>
+    <main class="container">
+        <!-- Profile Section -->
+        <header class="profile-header">
+            <div class="avatar-container">
+                <div class="avatar">
+                    <i data-feather="code" class="avatar-icon"></i>
+                </div>
+                <!-- Online status -->
+                <div class="status-badge"></div>
+            </div>
+            <h1 class="name">Oybekjon</h1>
+            <p class="role">Software Engineer</p>
+            <p class="bio">Zamonaviy va masshtabli web platformalar yarataman. Har doim o'rganishda va rivojlanishdaman.
+            </p>
+        </header>
 
-    <!-- Fizik tugmalar uchun konteyner -->
-    <div id="link-container">
-        <!-- Wrappers: physics bounds -->
-        <a href="https://t.me/yourusername" class="physics-item" data-app="telegram" target="_blank" draggable="false">
-            <div class="link-content">
-                <span class="icon">🚀</span> TELEGRAM: TEZKOR ALOQA, ANIQ NATIJA
-            </div>
-        </a>
-        <a href="https://instagram.com/yourusername" class="physics-item" data-app="instagram" target="_blank"
-            draggable="false">
-            <div class="link-content">
-                <span class="icon">📸</span> INSTAGRAM: SAHNA ORTI VA KREATIV
-            </div>
-        </a>
-        <a href="https://youtube.com/c/yourusername" class="physics-item" data-app="youtube" target="_blank"
-            draggable="false">
-            <div class="link-content">
-                <span class="icon">🎥</span> YOUTUBE: 100% PREMIUM KONTENT
-            </div>
-        </a>
-        <a href="https://github.com/yourusername" class="physics-item" data-app="github" target="_blank"
-            draggable="false">
-            <div class="link-content">
-                <span class="icon">💻</span> GITHUB: RAQOBATCHILAR TUSHMAGAN KOD
-            </div>
-        </a>
-        <a href="https://yourportfolio.com" class="physics-item" data-app="portfolio" target="_blank" draggable="false">
-            <div class="link-content">
-                <span class="icon">🎯</span> PORTFOLIO: QURUQ GAP EMAS, FAKT!
-            </div>
-        </a>
-    </div>
+        <!-- Links Section -->
+        <section class="links-section">
+            <a href="https://github.com/Oybekjon1227" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i data-feather="github"></i>
+                <span>GitHub</span>
+                <i data-feather="external-link" class="external-icon"></i>
+            </a>
+
+            <a href="https://youtube.com/c/yourusername" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i data-feather="youtube"></i>
+                <span>YouTube</span>
+                <i data-feather="external-link" class="external-icon"></i>
+            </a>
+
+            <a href="https://t.me/yourusername" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i data-feather="send"></i>
+                <span>Telegram</span>
+                <i data-feather="external-link" class="external-icon"></i>
+            </a>
+
+            <a href="https://instagram.com/yourusername" class="link-card" target="_blank" rel="noopener noreferrer">
+                <i data-feather="instagram"></i>
+                <span>Instagram</span>
+                <i data-feather="external-link" class="external-icon"></i>
+            </a>
+
+            <a href="https://yourportfolio.com" class="link-card portfolio-link" target="_blank"
+                rel="noopener noreferrer">
+                <i data-feather="briefcase"></i>
+                <span>Mening Portfoliom</span>
+                <i data-feather="external-link" class="external-icon"></i>
+            </a>
+        </section>
+
+        <!-- Social Icons / Footer -->
+        <footer class="social-footer">
+            <a href="mailto:your.email@example.com" class="social-icon" aria-label="Email">
+                <i data-feather="mail"></i>
+            </a>
+            <a href="https://twitter.com/yourusername" class="social-icon" aria-label="Twitter">
+                <i data-feather="twitter"></i>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" class="social-icon" aria-label="LinkedIn">
+                <i data-feather="linkedin"></i>
+            </a>
+        </footer>
+    </main>
+
+    <!-- JS -->
+    <script src="script.js"></script>
 </body>
 
 </html>

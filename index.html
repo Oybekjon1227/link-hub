@@ -3,91 +3,108 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oybekjon | Link Hub</title>
-    <!-- Premium Fonts: Inter and Fira Code -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- Feather Icons for professional UI -->
+    <!-- Feather Icons -->
     <script src="https://unpkg.com/feather-icons"></script>
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="background-grid"></div>
-    <div class="glow-blob"></div>
+    <div class="bg-glow top-glow"></div>
+    <div class="bg-glow bottom-glow"></div>
 
-    <main class="container">
-        <!-- Profile Section -->
-        <header class="profile-header">
-            <div class="avatar-container">
-                <div class="avatar">
-                    <i data-feather="code" class="avatar-icon"></i>
-                </div>
-                <!-- Online status -->
-                <div class="status-badge"></div>
-            </div>
-            <h1 class="name">Oybekjon</h1>
-            <p class="role">Software Engineer</p>
-            <p class="bio">Zamonaviy va masshtabli web platformalar yarataman. Har doim o'rganishda va rivojlanishdaman.
-            </p>
-        </header>
+    <header class="navbar">
+        <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L88.971 27.5 V72.5 L50 95 L11.029 72.5 V27.5 Z" stroke="url(#navGradOuter)"
+                    stroke-width="6" fill="#000" />
+                <path d="M50 28 L72 38 L50 48 L28 38 Z" fill="#FFA5C3" />
+                <path d="M50 41 L72 51 L50 61 L28 51 Z" fill="#00C3FF" />
+                <path d="M50 54 L72 64 L50 74 L28 64 Z" fill="#4B00FF" />
+                <defs>
+                    <linearGradient id="navGradOuter" x1="0" y1="0" x2="100" y2="100">
+                        <stop offset="0%" stop-color="#c53cff" />
+                        <stop offset="100%" stop-color="#00d2ff" />
+                    </linearGradient>
+                </defs>
+            </svg>
+            <span class="logo-text">Oybekjon</span>
+        </div>
 
-        <!-- Links Section -->
-        <section class="links-section">
-            <a href="https://github.com/Oybekjon1227" class="link-card" target="_blank" rel="noopener noreferrer">
+        <nav class="nav-links">
+            <a href="https://github.com/Oybekjon1227" target="_blank">Loyihalar</a>
+            <a href="https://t.me/yourusername" target="_blank">Telegram</a>
+            <a href="https://instagram.com/yourusername" target="_blank">Instagram</a>
+            <a href="https://youtube.com/c/yourusername" target="_blank">YouTube</a>
+            <a href="https://yourportfolio.com" target="_blank">Portfolio</a>
+        </nav>
+
+        <div class="nav-right">
+            <button class="theme-toggle" aria-label="Toggle Theme">
+                <i data-feather="sun" class="nav-icon"></i>
+            </button>
+            <a href="https://yourportfolio.com" class="btn btn-primary btn-sm" target="_blank">Get started</a>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-logo">
+            <svg class="huge-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5 L88.971 27.5 V72.5 L50 95 L11.029 72.5 V27.5 Z" stroke="url(#bigGradOuter)"
+                    stroke-width="5" fill="url(#bgInner)" />
+                <path d="M50 30 L72 40 L50 50 L28 40 Z" fill="#FFE0EB" />
+                <path d="M50 43 L72 53 L50 63 L28 53 Z" fill="#00C3FF" />
+                <path d="M50 56 L72 66 L50 76 L28 66 Z" fill="#4B00FF" />
+                <defs>
+                    <linearGradient id="bigGradOuter" x1="0" y1="0" x2="100" y2="100">
+                        <stop offset="0%" stop-color="#c53cff" />
+                        <stop offset="50%" stop-color="#00d2ff" />
+                        <stop offset="100%" stop-color="#5b3aff" />
+                    </linearGradient>
+                    <radialGradient id="bgInner" cx="50" cy="50" r="50">
+                        <stop offset="0%" stop-color="#2a1050" />
+                        <stop offset="100%" stop-color="#0b0a15" />
+                    </radialGradient>
+                </defs>
+            </svg>
+        </div>
+
+        <h1 class="hero-title">Oybekjon</h1>
+        <h2 class="hero-subtitle">Mening ijtimoiy tarmoqlarim va havolalarim</h2>
+
+        <p class="hero-description">
+            Oybekjon - yuqori darajada moslashtirilgan, ochiq kodli loyihalar va <br> qulay foydalanuvchi interfeysiga
+            ega zamonaviy veb-platformalar.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="https://yourportfolio.com" class="btn btn-primary" target="_blank">Get Started</a>
+            <a href="https://t.me/yourusername" class="btn btn-secondary" target="_blank">Bog'lanish</a>
+        </div>
+
+        <div class="social-footer">
+            <a href="https://github.com/Oybekjon1227" class="social-icon" aria-label="GitHub" target="_blank"
+                style="background: #111;">
                 <i data-feather="github"></i>
-                <span>GitHub</span>
-                <i data-feather="external-link" class="external-icon"></i>
             </a>
-
-            <a href="https://youtube.com/c/yourusername" class="link-card" target="_blank" rel="noopener noreferrer">
+            <a href="https://youtube.com/yourusername" class="social-icon" aria-label="YouTube" target="_blank"
+                style="background: #4752c4;">
                 <i data-feather="youtube"></i>
-                <span>YouTube</span>
-                <i data-feather="external-link" class="external-icon"></i>
             </a>
-
-            <a href="https://t.me/yourusername" class="link-card" target="_blank" rel="noopener noreferrer">
-                <i data-feather="send"></i>
-                <span>Telegram</span>
-                <i data-feather="external-link" class="external-icon"></i>
-            </a>
-
-            <a href="https://instagram.com/yourusername" class="link-card" target="_blank" rel="noopener noreferrer">
+            <a href="https://instagram.com/yourusername" class="social-icon" aria-label="Instagram" target="_blank"
+                style="background: #5b0bb5;">
                 <i data-feather="instagram"></i>
-                <span>Instagram</span>
-                <i data-feather="external-link" class="external-icon"></i>
             </a>
-
-            <a href="https://yourportfolio.com" class="link-card portfolio-link" target="_blank"
-                rel="noopener noreferrer">
-                <i data-feather="briefcase"></i>
-                <span>Mening Portfoliom</span>
-                <i data-feather="external-link" class="external-icon"></i>
-            </a>
-        </section>
-
-        <!-- Social Icons / Footer -->
-        <footer class="social-footer">
-            <a href="mailto:your.email@example.com" class="social-icon" aria-label="Email">
-                <i data-feather="mail"></i>
-            </a>
-            <a href="https://twitter.com/yourusername" class="social-icon" aria-label="Twitter">
-                <i data-feather="twitter"></i>
-            </a>
-            <a href="https://linkedin.com/in/yourusername" class="social-icon" aria-label="LinkedIn">
-                <i data-feather="linkedin"></i>
-            </a>
-        </footer>
+        </div>
     </main>
 
-    <!-- JS -->
     <script src="script.js"></script>
 </body>
 
